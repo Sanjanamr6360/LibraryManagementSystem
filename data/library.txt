@@ -1,0 +1,9 @@
+# ID,Type,Title,Author,Category,Year,IssuedTo,IssueDate
+201,BOOK,The Alchemist,Paulo Coelho,Novel,1988,-,-
+202,BOOK,Malgudi Days,R. K. Narayan,Novel,1943,-,-
+203,BOOK,Wings of Fire,A. P. J. Abdul Kalam,Biography,1999,-,-
+204,BOOK,Head First Java,Kathy Sierra,Programming,2005,Sanjana M R,2026-11-10
+205,BOOK,Effective Java,Joshua Bloch,Programming,2001,Vidhathri B U,2026-12-01
+206,BOOK,Clean Code,Robert C. Martin,Programming,2008,-,-
+207,MAGAZINE,Reader's Digest,Editorial Board,Literature,2026,-,-
+208,MAGAZINE,Digit,9.9 Media,Technology,2026,Deepak M R,2026-11-28
